@@ -51,7 +51,7 @@ export const CartProvider = ({ children }) => {
       console.log("🧑‍💼 Fetching cart for logged-in user");
 
       const res = await API.get("/cart/get", { headers });
-
+console.log("📦 Cart fetched successfully:", res);
       const fetchedCart = res.data.cart || {
         items: [],
         totalAmount: 0,
